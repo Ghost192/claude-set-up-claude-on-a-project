@@ -21,6 +21,7 @@ function createUser({ name, email }) {
   const user = { id: nextId, name, email };
   nextId += 1;
   users.push(user);
+  users.push(user);
   return user;
 }
 
